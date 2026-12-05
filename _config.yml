@@ -1,0 +1,5 @@
+title: Septenct（セプテンクト）── 七領域論理検証体系
+description: あらゆる論理構築における品質基準・検証フレームワーク
+remote_theme: pages-themes/slate@v0.2.0
+plugins:
+  - jekyll-remote-theme
