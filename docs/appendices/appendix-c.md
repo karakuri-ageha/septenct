@@ -30,7 +30,7 @@
 | コンセプト | 守護女神たち |
 | 説明 | 天秤で論理を量り、静かに先を見据える。セプテンクトの「Integritas（誠実さ）」を体現する姿 |
 
-![Female Guardians](images/septenct_mascot_female_guardians_gpt1.5.png)
+![Female Guardians](../../images/septenct_mascot_female_guardians_gpt1.5.png)
 
 #### Enchanting
 
@@ -39,7 +39,7 @@
 | コンセプト | 魅惑 |
 | 説明 | 知識を抱き、問いの火を灯す。無限列車の魅惑的な車掌 |
 
-![Enchanting](images/septenct_mascot_enchanting_gpt1.5.png)
+![Enchanting](../../images/septenct_mascot_enchanting_gpt1.5.png)
 
 #### Dignified
 
@@ -48,4 +48,4 @@
 | コンセプト | 威厳 |
 | 説明 | 白と赤の双柱が並び立つ姿。検証と鍛造、静寂と炎が一枚に収まるセプテンクトの全体像 |
 
-![Dignified](images/septenct_mascot_dignified_gpt1.5.png)
+![Dignified](../../images/septenct_mascot_dignified_gpt1.5.png)
